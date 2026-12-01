@@ -1,0 +1,18 @@
+{
+  "slug": "automatic-copyright-year",
+  "version": "1.1",
+  "package_sha256": "9e157536a99e737e995d8fcb4f7397c79faa247786d7aa732f0dc6bc97fa805c",
+  "tree_sha256": "a31c9def5cc523478371d1478c13e9b430c9a03e755917565ca82d33c6813805",
+  "changes": {
+    "upstream_sha256": "9e157536a99e737e995d8fcb4f7397c79faa247786d7aa732f0dc6bc97fa805c",
+    "replace": [
+      "script.js"
+    ]
+  },
+  "verified_files": 3,
+  "fixture_sha256": "9ebfbdf4726ffa57ea0cfc3dd174daf7d91a4d347f73722f9d6c6e39a57f0dc3",
+  "passed": true,
+  "wordpress": "7.1.5",
+  "php": "8.6.0",
+  "image": "wordpress@sha256:462758be945c1b380dccc4bb659decd8db7af45d0b7b124490839e658ffc28a4"
+}

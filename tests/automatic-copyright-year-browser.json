@@ -1,0 +1,13 @@
+{
+  "asset": "script.js",
+  "markup": "<footer><span>A [wpsos_year]</span><strong>B [wpsos_year] [wpsos_year]</strong></footer>",
+  "assertions": "const year=String(new Date().getFullYear()); if(document.querySelector('span').textContent!=='A '+year||document.querySelector('strong').textContent!=='B '+year+' '+year)throw Error('footer text or date mismatch');",
+  "result": {
+    "slug": "automatic-copyright-year",
+    "passed": true,
+    "result": "passed",
+    "script_sha256": "a25aca154c5fa4c2b7c32c89c0530bd95db393857452464520d3494c2961de72",
+    "wordpress_jquery_sha256": "cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf",
+    "playwright_browser_revision": 1243
+  }
+}

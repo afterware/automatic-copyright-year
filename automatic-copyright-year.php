@@ -1,10 +1,13 @@
 <?php
 /**
- * Plugin Name: Automatic Copyright Year
+ * Plugin Name: Automatic Copyright Year — Afterware
+ * Requires PHP: 8.3.28
+ * Requires at least: 6.8.3
+ * Update URI: https://updates.afterware.io/automatic-copyright-year
  * Plugin URI: http://www.wpsos.io/wordpress-plugin-automatic-copyright-year/
  * Description: Replaces '&lt;span&gt;[wpsos_year]&lt;/span&gt;' with the current year in widget texts and in the html element 'footer'
  * Author: WPSOS
- * Version: 1.1
+ * Version: 1.1.0.1
  * Author URI: http://www.wpsos.io/
  * Licence: GPLv2 or later
  */

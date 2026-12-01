@@ -1,10 +1,11 @@
 === Automatic Copyright Year ===
+Requires PHP: 8.3.28
 Contributors: miinasikk, citywanderer
 Donate link: http://www.wpsos.io/wordpress-plugin-automatic-copyright-year/
 Tags: copyright,shortcode,copyright year,footer copyright,widget
-Requires at least: 3.0.1
-Tested up to: 5.2.2
-Stable tag: 1.1
+Requires at least: 6.8.3
+Tested up to: 7.1.5
+Stable tag: 1.1.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Automatic Copyright Year keeps your copyright year always up to date automatically.
@@ -46,6 +47,9 @@ Let us know via the support forum.
 1. See screenshot of an example usage of the plugin in a widget.
 
 == Changelog ==
+
+= 1.1.0.1 =
+* Fix footer year replacement across text nodes and repeated year tokens.
 
 = 1.1 =
 * Allow using [wpsos_year] as shortcode.
